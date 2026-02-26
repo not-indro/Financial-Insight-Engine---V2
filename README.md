@@ -1,10 +1,10 @@
-# 🤖 Financial Insight Engine — V2
+# Financial Insight Engine — V2
 
 > **Enterprise-grade RAG system for intelligent financial analysis, powered by a hybrid LLM strategy with a fine-tuned Phi-3 model and Google Gemini Pro.**
 
 ---
 
-## � Preview
+## Preview
 
 ![Financial Insight Engine Interface](Financial%20Analyst%20Assistant%20App.png)
 
